@@ -1,31 +1,29 @@
 {
-  "updated_at": "2026-12-08T21:59:56+00:00",
+  "updated_at": "2026-12-10T01:56:13+00:00",
   "api": "https://apis.datos.gob.ar/series/api/series",
   "errors": [
-    "P1: se mantuvo la fuente anterior (No se pudo descargar P1 (145.3_INGNACUAL_DICI_M_38): HTTP Error 521: <none>)",
-    "P2: se mantuvo la fuente anterior (No se pudo descargar P2 (148.3_INUCLEONAL_DICI_M_19): HTTP Error 521: <none>)",
-    "P3: se mantuvo la fuente anterior (No se pudo descargar P3 (148.3_IREGULANAL_DICI_M_22): HTTP Error 521: <none>)",
-    "P6: se mantuvo la fuente anterior (No se pudo descargar P6 (147.3_IBIENESNAL_DICI_T_19): HTTP Error 521: <none>)",
-    "P7: se mantuvo la fuente anterior (No se pudo descargar P7 (147.3_ISERVICNAL_DICI_T_22): HTTP Error 521: <none>)",
-    "P8: se mantuvo la fuente anterior (No se pudo descargar P8 (148.1_IPC_ESTACINAL_DICI_T_25): HTTP Error 521: <none>)",
-    "A2: se mantuvo la fuente anterior (No se pudo descargar A2 (143.3_NO_PR_2004_A_31): HTTP Error 521: <none>)",
-    "S1: se mantuvo la fuente anterior (No se pudo descargar S1 (158.1_REPTE_0_0_5): HTTP Error 521: <none>)",
-    "S5: se mantuvo la fuente anterior (No se pudo descargar S5 (58.1_MP_0_M_13): HTTP Error 521: <none>)",
-    "E1: se mantuvo la fuente anterior (No se pudo descargar E1 (42.3_EPH_PUNTUATAL_0_M_30): HTTP Error 521: <none>)",
-    "EXT_EXPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_EXPORT (74.3_IET_0_M_16): HTTP Error 521: <none>)",
-    "EXT_IMPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_IMPORT (74.3_IIT_0_M_25): HTTP Error 521: <none>)",
-    "EXT_BALANCE: se mantuvo la fuente anterior (No se pudo descargar EXT_BALANCE (74.3_ISC_0_M_19): HTTP Error 521: <none>)",
-    "FISC_PRIMARY: se mantuvo la fuente anterior (No se pudo descargar FISC_PRIMARY (379.9_RESULTADO_017__31_73): HTTP Error 521: <none>)",
-    "FISC_FINANCIAL: se mantuvo la fuente anterior (No se pudo descargar FISC_FINANCIAL (379.9_RESULTADO_017__18_38): HTTP Error 521: <none>)",
-    "FISC_REVENUE_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar FISC_REVENUE_NOMINAL (172.3_TL_RECAION_M_0_0_17): HTTP Error 521: <none>)",
-    "FISC_INCOME_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_1993_2006 (379.7_ING_CORR_1006__18_96): HTTP Error 521: <none>)",
-    "FISC_INCOME_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2007_2014 (379.8_ING_CORR_2014__18_7): HTTP Error 521: <none>)",
-    "FISC_INCOME_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2015 (379.9_ING_CORR_2017__13_2): HTTP Error 521: <none>)",
-    "FISC_SPENDING_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_1993_2006 (379.7_GTOS_PRIMA006__44_3): HTTP Error 521: <none>)",
-    "FISC_SPENDING_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2007_2014 (379.8_GTOS_PRIMA014__44_35): HTTP Error 521: <none>)",
-    "FISC_SPENDING_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2015 (379.9_GTOS_PRIMA017__39_96): HTTP Error 521: <none>)",
-    "ENERGY_SUBSIDIES_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar ENERGY_SUBSIDIES_NOMINAL (452.2_ENERGIAGIA_0_T_7_56): HTTP Error 521: <none>)",
-    "GDP: se mantuvo la fuente anterior (No se pudo descargar GDP (4.4_OGP_2004_T_17): HTTP Error 521: <none>)",
+    "P1: se mantuvo la fuente anterior (No se pudo descargar P1 (145.3_INGNACUAL_DICI_M_38): The read operation timed out)",
+    "P2: se mantuvo la fuente anterior (No se pudo descargar P2 (148.3_INUCLEONAL_DICI_M_19): The read operation timed out)",
+    "P3: se mantuvo la fuente anterior (No se pudo descargar P3 (148.3_IREGULANAL_DICI_M_22): The read operation timed out)",
+    "P6: se mantuvo la fuente anterior (No se pudo descargar P6 (147.3_IBIENESNAL_DICI_T_19): The read operation timed out)",
+    "P7: se mantuvo la fuente anterior (No se pudo descargar P7 (147.3_ISERVICNAL_DICI_T_22): The read operation timed out)",
+    "P8: se mantuvo la fuente anterior (No se pudo descargar P8 (148.1_IPC_ESTACINAL_DICI_T_25): The read operation timed out)",
+    "S1: se mantuvo la fuente anterior (No se pudo descargar S1 (158.1_REPTE_0_0_5): The read operation timed out)",
+    "S5: se mantuvo la fuente anterior (No se pudo descargar S5 (58.1_MP_0_M_13): The read operation timed out)",
+    "E1: se mantuvo la fuente anterior (No se pudo descargar E1 (42.3_EPH_PUNTUATAL_0_M_30): The read operation timed out)",
+    "EXT_EXPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_EXPORT (74.3_IET_0_M_16): The read operation timed out)",
+    "EXT_IMPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_IMPORT (74.3_IIT_0_M_25): The read operation timed out)",
+    "FISC_PRIMARY: se mantuvo la fuente anterior (No se pudo descargar FISC_PRIMARY (379.9_RESULTADO_017__31_73): The read operation timed out)",
+    "FISC_FINANCIAL: se mantuvo la fuente anterior (No se pudo descargar FISC_FINANCIAL (379.9_RESULTADO_017__18_38): The read operation timed out)",
+    "FISC_REVENUE_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar FISC_REVENUE_NOMINAL (172.3_TL_RECAION_M_0_0_17): The read operation timed out)",
+    "FISC_INCOME_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_1993_2006 (379.7_ING_CORR_1006__18_96): The read operation timed out)",
+    "FISC_INCOME_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2007_2014 (379.8_ING_CORR_2014__18_7): The read operation timed out)",
+    "FISC_INCOME_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2015 (379.9_ING_CORR_2017__13_2): The read operation timed out)",
+    "FISC_SPENDING_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_1993_2006 (379.7_GTOS_PRIMA006__44_3): The read operation timed out)",
+    "FISC_SPENDING_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2007_2014 (379.8_GTOS_PRIMA014__44_35): The read operation timed out)",
+    "FISC_SPENDING_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2015 (379.9_GTOS_PRIMA017__39_96): The read operation timed out)",
+    "ENERGY_SUBSIDIES_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar ENERGY_SUBSIDIES_NOMINAL (452.2_ENERGIAGIA_0_T_7_56): The read operation timed out)",
+    "GDP: se mantuvo la fuente anterior (No se pudo descargar GDP (4.4_OGP_2004_T_17): The read operation timed out)",
     "IS_PRIVATE_REGISTERED_REAL: se mantuvo la copia anterior",
     "IS_SECTOR_REAL_COMPARISON: se mantuvo la copia anterior"
   ],
@@ -12492,6 +12490,10 @@
         {
           "date": "2026-12-02",
           "value": 463279.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 484681.0
         }
       ]
     },
@@ -15331,6 +15333,10 @@
         {
           "date": "2026-12-02",
           "value": 4475292.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4454309.0
         }
       ]
     },
@@ -38769,7 +38775,7 @@
         },
         {
           "date": "2026-11-24",
-          "value": 46444.0
+          "value": 46442.0
         },
         {
           "date": "2026-11-25",
@@ -38789,7 +38795,11 @@
         },
         {
           "date": "2026-12-01",
-          "value": 46510.0
+          "value": 46519.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 46670.0
         }
       ]
     },
@@ -69245,6 +69255,10 @@
         {
           "date": "2026-12-02",
           "value": 48805.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 49167.0
         }
       ]
     },
@@ -96512,6 +96526,10 @@
         {
           "date": "2026-12-03",
           "value": 23.5625
+        },
+        {
+          "date": "2026-12-04",
+          "value": 22.0625
         }
       ]
     },
@@ -114935,6 +114953,10 @@
         {
           "date": "2026-12-03",
           "value": 24.24
+        },
+        {
+          "date": "2026-12-04",
+          "value": 25.98
         }
       ]
     },
@@ -138394,6 +138416,10 @@
         {
           "date": "2026-12-01",
           "value": 49371.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 48805.0
         }
       ]
     },
@@ -161853,6 +161879,10 @@
         {
           "date": "2026-12-01",
           "value": 1619.2463
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1617.5855
         }
       ]
     },
@@ -185315,7 +185345,11 @@
         },
         {
           "date": "2026-12-03",
-          "value": 1.17
+          "value": 1.18
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.96
         }
       ]
     },
@@ -186676,6 +186710,10 @@
         {
           "date": "2026-12-03",
           "value": 825623.2329
+        },
+        {
+          "date": "2026-12-04",
+          "value": -1649948.6914
         }
       ]
     },
@@ -196623,7 +196661,7 @@
         },
         {
           "date": "2026-09-30",
-          "value": 2223191.192105212
+          "value": 2223076.6387135163
         },
         {
           "date": "2026-10-01",
@@ -197092,11 +197130,11 @@
         },
         {
           "date": "2005-02-01",
-          "value": 22631.663470158
+          "value": 22631.6634701581
         },
         {
           "date": "2005-03-01",
-          "value": 22427.980700593
+          "value": 22427.9807005931
         },
         {
           "date": "2005-04-01",
@@ -197136,15 +197174,15 @@
         },
         {
           "date": "2006-01-01",
-          "value": 27119.4705275908
+          "value": 27119.4705275907
         },
         {
           "date": "2006-02-01",
-          "value": 27635.3175938397
+          "value": 27635.3175938396
         },
         {
           "date": "2006-03-01",
-          "value": 27825.2177726274
+          "value": 27825.2177726276
         },
         {
           "date": "2006-04-01",
@@ -197188,31 +197226,31 @@
         },
         {
           "date": "2007-02-01",
-          "value": 34299.9121775538
+          "value": 34299.9121775537
         },
         {
           "date": "2007-03-01",
-          "value": 35000.2281044735
+          "value": 35000.2281044738
         },
         {
           "date": "2007-04-01",
-          "value": 35419.5544248448
+          "value": 35419.5544248447
         },
         {
           "date": "2007-05-01",
-          "value": 35777.5107247347
+          "value": 35777.5107247345
         },
         {
           "date": "2007-06-01",
-          "value": 36026.2584787461
+          "value": 36026.2584787459
         },
         {
           "date": "2007-07-01",
-          "value": 36556.6288281283
+          "value": 36556.628828128
         },
         {
           "date": "2007-08-01",
-          "value": 36714.7218565987
+          "value": 36714.7218565985
         },
         {
           "date": "2007-09-01",
@@ -197220,43 +197258,43 @@
         },
         {
           "date": "2007-10-01",
-          "value": 37135.7251924084
+          "value": 37135.7251924088
         },
         {
           "date": "2007-11-01",
-          "value": 38070.3700620942
+          "value": 38070.3700620948
         },
         {
           "date": "2007-12-01",
-          "value": 38686.1182149215
+          "value": 38686.1182149223
         },
         {
           "date": "2008-01-01",
-          "value": 39697.0438403818
+          "value": 39697.0438403825
         },
         {
           "date": "2008-02-01",
-          "value": 39592.152878748
+          "value": 39592.1528787476
         },
         {
           "date": "2008-03-01",
-          "value": 39374.4982871989
+          "value": 39374.4982871987
         },
         {
           "date": "2008-04-01",
-          "value": 39791.8195848603
+          "value": 39791.8195848592
         },
         {
           "date": "2008-05-01",
-          "value": 40585.634162969
+          "value": 40585.6341629678
         },
         {
           "date": "2008-06-01",
-          "value": 39989.5705261988
+          "value": 39989.570526198
         },
         {
           "date": "2008-07-01",
-          "value": 39797.8767446124
+          "value": 39797.8767446118
         },
         {
           "date": "2008-08-01",
@@ -197264,875 +197302,875 @@
         },
         {
           "date": "2008-09-01",
-          "value": 39983.0539874622
+          "value": 39983.0539874627
         },
         {
           "date": "2008-10-01",
-          "value": 40124.5151598602
+          "value": 40124.5151598616
         },
         {
           "date": "2008-11-01",
-          "value": 39826.5541312925
+          "value": 39826.5541312946
         },
         {
           "date": "2008-12-01",
-          "value": 39472.0663605825
+          "value": 39472.0663605853
         },
         {
           "date": "2009-01-01",
-          "value": 39369.2523804267
+          "value": 39369.252380429
         },
         {
           "date": "2009-02-01",
-          "value": 39336.4587126532
+          "value": 39336.4587126524
         },
         {
           "date": "2009-03-01",
-          "value": 39404.8775318385
+          "value": 39404.8775318361
         },
         {
           "date": "2009-04-01",
-          "value": 39490.1275728523
+          "value": 39490.1275728483
         },
         {
           "date": "2009-05-01",
-          "value": 39358.5625836122
+          "value": 39358.5625836082
         },
         {
           "date": "2009-06-01",
-          "value": 39331.3780327022
+          "value": 39331.3780327
         },
         {
           "date": "2009-07-01",
-          "value": 39202.7803867287
+          "value": 39202.7803867283
         },
         {
           "date": "2009-08-01",
-          "value": 38929.7795675675
+          "value": 38929.7795675678
         },
         {
           "date": "2009-09-01",
-          "value": 38532.1965456404
+          "value": 38532.1965456405
         },
         {
           "date": "2009-10-01",
-          "value": 38059.0895167098
+          "value": 38059.0895167167
         },
         {
           "date": "2009-11-01",
-          "value": 37932.7314788654
+          "value": 37932.7314788694
         },
         {
           "date": "2009-12-01",
-          "value": 37754.6936131495
+          "value": 37754.6936131543
         },
         {
           "date": "2010-01-01",
-          "value": 37582.9720040063
+          "value": 37582.972004011
         },
         {
           "date": "2010-02-01",
-          "value": 37074.8769044667
+          "value": 37074.8769044688
         },
         {
           "date": "2010-03-01",
-          "value": 37210.6884669794
+          "value": 37210.6884669813
         },
         {
           "date": "2010-04-01",
-          "value": 38085.7204218677
+          "value": 38085.7204218389
         },
         {
           "date": "2010-05-01",
-          "value": 38530.4774001657
+          "value": 38530.4774001605
         },
         {
           "date": "2010-06-01",
-          "value": 38844.6632986998
+          "value": 38844.663298701
         },
         {
           "date": "2010-07-01",
-          "value": 39110.8843080518
+          "value": 39110.8843080534
         },
         {
           "date": "2010-08-01",
-          "value": 39645.3816885046
+          "value": 39645.3816885067
         },
         {
           "date": "2010-09-01",
-          "value": 39997.3994678699
+          "value": 39997.3994678728
         },
         {
           "date": "2010-10-01",
-          "value": 40563.9667069197
+          "value": 40563.966706935
         },
         {
           "date": "2010-11-01",
-          "value": 40836.5075996238
+          "value": 40836.5075996316
         },
         {
           "date": "2010-12-01",
-          "value": 41543.4570963655
+          "value": 41543.4570963738
         },
         {
           "date": "2011-01-01",
-          "value": 42165.9219550478
+          "value": 42165.9219550558
         },
         {
           "date": "2011-02-01",
-          "value": 42914.209216031
+          "value": 42914.2092160355
         },
         {
           "date": "2011-03-01",
-          "value": 43428.9562350263
+          "value": 43428.9562350273
         },
         {
           "date": "2011-04-01",
-          "value": 44055.3176378302
+          "value": 44055.3176377649
         },
         {
           "date": "2011-05-01",
-          "value": 44705.9402569452
+          "value": 44705.9402569183
         },
         {
           "date": "2011-06-01",
-          "value": 45632.6680562203
+          "value": 45632.6680561977
         },
         {
           "date": "2011-07-01",
-          "value": 46673.4165678289
+          "value": 46673.41656781
         },
         {
           "date": "2011-08-01",
-          "value": 47461.0586136358
+          "value": 47461.0586136418
         },
         {
           "date": "2011-09-01",
-          "value": 48568.7910453385
+          "value": 48568.7910453948
         },
         {
           "date": "2011-10-01",
-          "value": 49770.0831613449
+          "value": 49770.083161454
         },
         {
           "date": "2011-11-01",
-          "value": 50091.2547872458
+          "value": 50091.2547873609
         },
         {
           "date": "2011-12-01",
-          "value": 50314.5850644129
+          "value": 50314.5850644782
         },
         {
           "date": "2012-01-01",
-          "value": 50762.5328091793
+          "value": 50762.5328091447
         },
         {
           "date": "2012-02-01",
-          "value": 51358.1497931847
+          "value": 51358.1497930582
         },
         {
           "date": "2012-03-01",
-          "value": 51976.1103504856
+          "value": 51976.1103503347
         },
         {
           "date": "2012-04-01",
-          "value": 52087.7465090898
+          "value": 52087.746508893
         },
         {
           "date": "2012-05-01",
-          "value": 52194.4723272401
+          "value": 52194.4723271766
         },
         {
           "date": "2012-06-01",
-          "value": 53365.7701405575
+          "value": 53365.7701405501
         },
         {
           "date": "2012-07-01",
-          "value": 54152.4338585761
+          "value": 54152.433858591
         },
         {
           "date": "2012-08-01",
-          "value": 55025.6711148218
+          "value": 55025.671114883
         },
         {
           "date": "2012-09-01",
-          "value": 55151.709254989
+          "value": 55151.7092552065
         },
         {
           "date": "2012-10-01",
-          "value": 55427.4970169429
+          "value": 55427.4970172774
         },
         {
           "date": "2012-11-01",
-          "value": 56106.277075159
+          "value": 56106.2770755513
         },
         {
           "date": "2012-12-01",
-          "value": 56885.0641338424
+          "value": 56885.0641340469
         },
         {
           "date": "2013-01-01",
-          "value": 57348.7886863053
+          "value": 57348.7886861298
         },
         {
           "date": "2013-02-01",
-          "value": 58049.4763414232
+          "value": 58049.4763409214
         },
         {
           "date": "2013-03-01",
-          "value": 58783.120106026
+          "value": 58783.120105432
         },
         {
           "date": "2013-04-01",
-          "value": 59735.1983820296
+          "value": 59735.1983815425
         },
         {
           "date": "2013-05-01",
-          "value": 60336.8760847667
+          "value": 60336.8760845796
         },
         {
           "date": "2013-06-01",
-          "value": 60530.1127616289
+          "value": 60530.1127619218
         },
         {
           "date": "2013-07-01",
-          "value": 60613.6473100844
+          "value": 60613.6473101892
         },
         {
           "date": "2013-08-01",
-          "value": 60906.7293659111
+          "value": 60906.729366055
         },
         {
           "date": "2013-09-01",
-          "value": 60901.7262313424
+          "value": 60901.7262318841
         },
         {
           "date": "2013-10-01",
-          "value": 60862.2253300911
+          "value": 60862.2253307529
         },
         {
           "date": "2013-11-01",
-          "value": 60462.4009873079
+          "value": 60462.400988339
         },
         {
           "date": "2013-12-01",
-          "value": 60158.4709149914
+          "value": 60158.470915721
         },
         {
           "date": "2014-01-01",
-          "value": 59767.9685214698
+          "value": 59767.9685200838
         },
         {
           "date": "2014-02-01",
-          "value": 58851.7660440858
+          "value": 58851.7660441561
         },
         {
           "date": "2014-03-01",
-          "value": 57730.6091481603
+          "value": 57730.6091436886
         },
         {
           "date": "2014-04-01",
-          "value": 56891.2758588905
+          "value": 56891.2758593185
         },
         {
           "date": "2014-05-01",
-          "value": 56280.725701564
+          "value": 56280.725702378
         },
         {
           "date": "2014-06-01",
-          "value": 55723.724859241
+          "value": 55723.7248611105
         },
         {
           "date": "2014-07-01",
-          "value": 55208.6591452528
+          "value": 55208.6591465534
         },
         {
           "date": "2014-08-01",
-          "value": 54708.5105808738
+          "value": 54708.5105814652
         },
         {
           "date": "2014-09-01",
-          "value": 53960.2756046405
+          "value": 53960.275604614
         },
         {
           "date": "2014-10-01",
-          "value": 54117.428656152
+          "value": 54117.428655465
         },
         {
           "date": "2014-11-01",
-          "value": 53977.632169007
+          "value": 53977.6321691741
         },
         {
           "date": "2014-12-01",
-          "value": 54220.1425367855
+          "value": 54220.1425372569
         },
         {
           "date": "2015-01-01",
-          "value": 54806.8261228087
+          "value": 54806.8261201617
         },
         {
           "date": "2015-02-01",
-          "value": 55581.8221238231
+          "value": 55581.8221254245
         },
         {
           "date": "2015-03-01",
-          "value": 56225.6314055202
+          "value": 56225.6313975667
         },
         {
           "date": "2015-04-01",
-          "value": 56957.6630212952
+          "value": 56957.6630234472
         },
         {
           "date": "2015-05-01",
-          "value": 57215.3421787006
+          "value": 57215.3421818179
         },
         {
           "date": "2015-06-01",
-          "value": 57641.9343485382
+          "value": 57641.9343539546
         },
         {
           "date": "2015-07-01",
-          "value": 58200.4779750617
+          "value": 58200.4779792069
         },
         {
           "date": "2015-08-01",
-          "value": 58675.7199788476
+          "value": 58675.7199797289
         },
         {
           "date": "2015-09-01",
-          "value": 58596.6428069823
+          "value": 58596.6428038869
         },
         {
           "date": "2015-10-01",
-          "value": 59555.0017020635
+          "value": 59555.0016962529
         },
         {
           "date": "2015-11-01",
-          "value": 60563.5877338328
+          "value": 60563.5877298642
         },
         {
           "date": "2015-12-01",
-          "value": 60110.8406507049
+          "value": 60110.8406499764
         },
         {
           "date": "2016-01-01",
-          "value": 58207.8363084736
+          "value": 58207.8363065644
         },
         {
           "date": "2016-02-01",
-          "value": 56020.8723336066
+          "value": 56020.8723398609
         },
         {
           "date": "2016-03-01",
-          "value": 55356.763945902
+          "value": 55356.7639361173
         },
         {
           "date": "2016-04-01",
-          "value": 53173.1288728534
+          "value": 53173.1288777311
         },
         {
           "date": "2016-05-01",
-          "value": 52188.2139062257
+          "value": 52188.2139122616
         },
         {
           "date": "2016-06-01",
-          "value": 51341.1697551725
+          "value": 51341.1697634765
         },
         {
           "date": "2016-07-01",
-          "value": 50770.7055543571
+          "value": 50770.7055622158
         },
         {
           "date": "2016-08-01",
-          "value": 50332.4838095192
+          "value": 50332.4838145484
         },
         {
           "date": "2016-09-01",
-          "value": 50394.8368754322
+          "value": 50394.836880537
         },
         {
           "date": "2016-10-01",
-          "value": 49844.3947330116
+          "value": 49844.3946911193
         },
         {
           "date": "2016-11-01",
-          "value": 49794.1864036028
+          "value": 49794.1863931514
         },
         {
           "date": "2016-12-01",
-          "value": 50685.8510448556
+          "value": 50685.8510504127
         },
         {
           "date": "2017-01-01",
-          "value": 51198.4515797084
+          "value": 51198.4515851103
         },
         {
           "date": "2017-02-01",
-          "value": 52027.7887847302
+          "value": 52027.7887970585
         },
         {
           "date": "2017-03-01",
-          "value": 52311.1298592835
+          "value": 52311.1298587972
         },
         {
           "date": "2017-04-01",
-          "value": 52534.4948811251
+          "value": 52534.4948882082
         },
         {
           "date": "2017-05-01",
-          "value": 52738.821080527
+          "value": 52738.8210853515
         },
         {
           "date": "2017-06-01",
-          "value": 53454.7963085301
+          "value": 53454.796314342
         },
         {
           "date": "2017-07-01",
-          "value": 53944.6150348265
+          "value": 53944.6150417154
         },
         {
           "date": "2017-08-01",
-          "value": 54916.8398201445
+          "value": 54916.8398251687
         },
         {
           "date": "2017-09-01",
-          "value": 56075.1402802821
+          "value": 56075.1402903984
         },
         {
           "date": "2017-10-01",
-          "value": 57577.1556907901
+          "value": 57577.1556123907
         },
         {
           "date": "2017-11-01",
-          "value": 59108.5811671007
+          "value": 59108.5811565058
         },
         {
           "date": "2017-12-01",
-          "value": 59771.0928429341
+          "value": 59771.0928637874
         },
         {
           "date": "2018-01-01",
-          "value": 60659.8821562041
+          "value": 60659.882171813
         },
         {
           "date": "2018-02-01",
-          "value": 61412.2217877377
+          "value": 61412.2218024285
         },
         {
           "date": "2018-03-01",
-          "value": 62002.8898248299
+          "value": 62002.8898597639
         },
         {
           "date": "2018-04-01",
-          "value": 62528.4390229462
+          "value": 62528.4390358268
         },
         {
           "date": "2018-05-01",
-          "value": 62727.7339194705
+          "value": 62727.7338745518
         },
         {
           "date": "2018-06-01",
-          "value": 61642.8445922949
+          "value": 61642.8446012272
         },
         {
           "date": "2018-07-01",
-          "value": 60340.363700209
+          "value": 60340.3637054146
         },
         {
           "date": "2018-08-01",
-          "value": 58608.5232052696
+          "value": 58608.5232041658
         },
         {
           "date": "2018-09-01",
-          "value": 55716.7728678579
+          "value": 55716.7728811013
         },
         {
           "date": "2018-10-01",
-          "value": 52239.4372609903
+          "value": 52239.4371523271
         },
         {
           "date": "2018-11-01",
-          "value": 50166.787260515
+          "value": 50166.7872569125
         },
         {
           "date": "2018-12-01",
-          "value": 48428.7197014099
+          "value": 48428.7197409486
         },
         {
           "date": "2019-01-01",
-          "value": 46607.273454718
+          "value": 46607.2734825146
         },
         {
           "date": "2019-02-01",
-          "value": 45262.6046640803
+          "value": 45262.6046625906
         },
         {
           "date": "2019-03-01",
-          "value": 43629.3511419523
+          "value": 43629.3512330984
         },
         {
           "date": "2019-04-01",
-          "value": 42064.0342949762
+          "value": 42064.0343466968
         },
         {
           "date": "2019-05-01",
-          "value": 40865.2576684145
+          "value": 40865.2576215243
         },
         {
           "date": "2019-06-01",
-          "value": 39680.597469227
+          "value": 39680.5975058151
         },
         {
           "date": "2019-07-01",
-          "value": 38908.7587744193
+          "value": 38908.7587448235
         },
         {
           "date": "2019-08-01",
-          "value": 38080.9946235859
+          "value": 38080.9945295244
         },
         {
           "date": "2019-09-01",
-          "value": 37414.1420466701
+          "value": 37414.1419378622
         },
         {
           "date": "2019-10-01",
-          "value": 37576.1880058679
+          "value": 37576.1878408186
         },
         {
           "date": "2019-11-01",
-          "value": 37186.4281985755
+          "value": 37186.4281611528
         },
         {
           "date": "2019-12-01",
-          "value": 36790.1659026863
+          "value": 36790.1661760463
         },
         {
           "date": "2020-01-01",
-          "value": 36546.6948059043
+          "value": 36546.6948564087
         },
         {
           "date": "2020-02-01",
-          "value": 36641.4567326385
+          "value": 36641.4567340295
         },
         {
           "date": "2020-03-01",
-          "value": 36891.7642811644
+          "value": 36891.7644531497
         },
         {
           "date": "2020-04-01",
-          "value": 38753.070001284
+          "value": 38753.0701312416
         },
         {
           "date": "2020-05-01",
-          "value": 39719.4836944458
+          "value": 39719.4837073063
         },
         {
           "date": "2020-06-01",
-          "value": 40158.2960348474
+          "value": 40158.2961400815
         },
         {
           "date": "2020-07-01",
-          "value": 40493.341749206
+          "value": 40493.3416360461
         },
         {
           "date": "2020-08-01",
-          "value": 40973.6718734752
+          "value": 40973.6715211935
         },
         {
           "date": "2020-09-01",
-          "value": 41206.0531175332
+          "value": 41206.052688116
         },
         {
           "date": "2020-10-01",
-          "value": 40996.7687664063
+          "value": 40996.7684261557
         },
         {
           "date": "2020-11-01",
-          "value": 40590.9698160101
+          "value": 40590.9697699109
         },
         {
           "date": "2020-12-01",
-          "value": 40237.3660365715
+          "value": 40237.366689112
         },
         {
           "date": "2021-01-01",
-          "value": 40122.2906457789
+          "value": 40122.2908825823
         },
         {
           "date": "2021-02-01",
-          "value": 40022.9211504325
+          "value": 40022.9212266051
         },
         {
           "date": "2021-03-01",
-          "value": 39201.0221213774
+          "value": 39201.0223730817
         },
         {
           "date": "2021-04-01",
-          "value": 38002.6727383669
+          "value": 38002.6730176591
         },
         {
           "date": "2021-05-01",
-          "value": 37110.3596738031
+          "value": 37110.3598505135
         },
         {
           "date": "2021-06-01",
-          "value": 36392.9308616903
+          "value": 36392.9310242965
         },
         {
           "date": "2021-07-01",
-          "value": 36169.2582493634
+          "value": 36169.2582011979
         },
         {
           "date": "2021-08-01",
-          "value": 36305.2421356164
+          "value": 36305.2419009567
         },
         {
           "date": "2021-09-01",
-          "value": 36683.5000994061
+          "value": 36683.4976157498
         },
         {
           "date": "2021-10-01",
-          "value": 37327.4065016873
+          "value": 37327.4060597272
         },
         {
           "date": "2021-11-01",
-          "value": 38428.3423791348
+          "value": 38428.3424903803
         },
         {
           "date": "2021-12-01",
-          "value": 39375.6869451594
+          "value": 39375.6887547864
         },
         {
           "date": "2022-01-01",
-          "value": 39379.4063401082
+          "value": 39379.4067795423
         },
         {
           "date": "2022-02-01",
-          "value": 39164.0682578408
+          "value": 39164.0688307454
         },
         {
           "date": "2022-03-01",
-          "value": 38974.8007073377
+          "value": 38974.8010000226
         },
         {
           "date": "2022-04-01",
-          "value": 38602.2415882967
+          "value": 38602.2419846584
         },
         {
           "date": "2022-05-01",
-          "value": 38190.7787915284
+          "value": 38190.7790865669
         },
         {
           "date": "2022-06-01",
-          "value": 38019.1579563464
+          "value": 38019.158079984
         },
         {
           "date": "2022-07-01",
-          "value": 37027.3906765077
+          "value": 37027.3905466322
         },
         {
           "date": "2022-08-01",
-          "value": 36204.2701590497
+          "value": 36204.2698084415
         },
         {
           "date": "2022-09-01",
-          "value": 35135.0960457885
+          "value": 35135.0907576996
         },
         {
           "date": "2022-10-01",
-          "value": 34046.0873424241
+          "value": 34046.0868613406
         },
         {
           "date": "2022-11-01",
-          "value": 33631.0530378988
+          "value": 33631.0536034641
         },
         {
           "date": "2022-12-01",
-          "value": 33846.252626218
+          "value": 33846.2555877435
         },
         {
           "date": "2023-01-01",
-          "value": 33396.5526895445
+          "value": 33396.5538451616
         },
         {
           "date": "2023-02-01",
-          "value": 33473.0502023442
+          "value": 33473.0517409723
         },
         {
           "date": "2023-03-01",
-          "value": 33672.7391321714
+          "value": 33672.7397825773
         },
         {
           "date": "2023-04-01",
-          "value": 33850.5557848359
+          "value": 33850.5564318081
         },
         {
           "date": "2023-05-01",
-          "value": 33797.7131561686
+          "value": 33797.7134910383
         },
         {
           "date": "2023-06-01",
-          "value": 33284.2202432717
+          "value": 33284.2199738453
         },
         {
           "date": "2023-07-01",
-          "value": 32639.0973662168
+          "value": 32639.096581743
         },
         {
           "date": "2023-08-01",
-          "value": 31325.9285865168
+          "value": 31325.9275284972
         },
         {
           "date": "2023-09-01",
-          "value": 29754.3550115017
+          "value": 29754.3465031059
         },
         {
           "date": "2023-10-01",
-          "value": 31030.9536271186
+          "value": 31030.9530056287
         },
         {
           "date": "2023-11-01",
-          "value": 29441.5304355952
+          "value": 29441.5316797535
         },
         {
           "date": "2023-12-01",
-          "value": 25055.9092637797
+          "value": 25055.9138205516
         },
         {
           "date": "2024-01-01",
-          "value": 21485.2670133323
+          "value": 21485.2694415087
         },
         {
           "date": "2024-02-01",
-          "value": 22163.7980206621
+          "value": 22163.8011565624
         },
         {
           "date": "2024-03-01",
-          "value": 21883.0968094716
+          "value": 21883.0983744812
         },
         {
           "date": "2024-04-01",
-          "value": 21538.557556093
+          "value": 21538.5587073198
         },
         {
           "date": "2024-05-01",
-          "value": 22547.3810203247
+          "value": 22547.381339754
         },
         {
           "date": "2024-06-01",
-          "value": 24058.5649163476
+          "value": 24058.5639122142
         },
         {
           "date": "2024-07-01",
-          "value": 26328.5631430056
+          "value": 26328.5607093039
         },
         {
           "date": "2024-08-01",
-          "value": 28865.0692699493
+          "value": 28865.0653738858
         },
         {
           "date": "2024-09-01",
-          "value": 31354.1788951134
+          "value": 31354.1678516766
         },
         {
           "date": "2024-10-01",
-          "value": 33619.4871798969
+          "value": 33619.4861603252
         },
         {
           "date": "2024-11-01",
-          "value": 35982.5102715024
+          "value": 35982.5131485863
         },
         {
           "date": "2024-12-01",
-          "value": 38009.1108065335
+          "value": 38009.1168195291
         },
         {
           "date": "2025-01-01",
-          "value": 40296.0590612621
+          "value": 40296.0640118193
         },
         {
           "date": "2025-02-01",
-          "value": 42289.6391081687
+          "value": 42289.6436840817
         },
         {
           "date": "2025-03-01",
-          "value": 44139.713106761
+          "value": 44139.7161331506
         },
         {
           "date": "2025-04-01",
-          "value": 45892.9134467382
+          "value": 45892.9154515283
         },
         {
           "date": "2025-05-01",
-          "value": 47437.6877544898
+          "value": 47437.6878735869
         },
         {
           "date": "2025-06-01",
-          "value": 48345.7218927944
+          "value": 48345.7196860322
         },
         {
           "date": "2025-07-01",
-          "value": 48987.4762667057
+          "value": 48987.4716470317
         },
         {
           "date": "2025-08-01",
-          "value": 49573.5269977374
+          "value": 49573.519873373
         },
         {
           "date": "2025-09-01",
-          "value": 49552.7477184985
+          "value": 49552.7348571012
         },
         {
           "date": "2025-10-01",
-          "value": 50167.8595640411
+          "value": 50167.8572590336
         },
         {
           "date": "2025-11-01",
-          "value": 50105.333121482
+          "value": 50105.3379088959
         },
         {
           "date": "2025-12-01",
-          "value": 50670.3777699417
+          "value": 50670.3855750725
         },
         {
           "date": "2026-01-01",
-          "value": 50712.2130686477
+          "value": 50712.2204671382
         },
         {
           "date": "2026-02-01",
-          "value": 50641.8592682182
+          "value": 50641.8649823847
         },
         {
           "date": "2026-03-01",
-          "value": 50395.0945121503
+          "value": 50395.0988475246
         },
         {
           "date": "2026-04-01",
-          "value": 49963.9253402893
+          "value": 49963.9281850467
         },
         {
           "date": "2026-05-01",
-          "value": 49611.2864958976
+          "value": 49611.2863884643
         },
         {
           "date": "2026-06-01",
-          "value": 49302.9960123414
+          "value": 49302.992846363
         },
         {
           "date": "2026-07-01",
-          "value": 49111.1212760714
+          "value": 49111.1150714667
         },
         {
           "date": "2026-08-01",
-          "value": 48877.3002307851
+          "value": 48877.290489799
         },
         {
           "date": "2026-09-01",
-          "value": 48848.2395127774
+          "value": 48848.2247572709
         },
         {
           "date": "2026-10-01",
-          "value": 48850.1398692305
+          "value": 48850.0933703425
         }
       ],
       "deflator": {
@@ -255785,6 +255823,10 @@
             {
               "date": "2026-12-04",
               "value": 1619.0835
+            },
+            {
+              "date": "2026-12-09",
+              "value": 1624.4364
             }
           ],
           "color": "#0a2540"
@@ -280882,6 +280924,10 @@
         {
           "date": "2026-12-01",
           "value": 34.73148
+        },
+        {
+          "date": "2026-12-02",
+          "value": 42.33148
         }
       ],
       "calculation": {
@@ -296856,7 +296902,7 @@
             },
             {
               "date": "2026-11-25",
-              "value": 60.19
+              "value": 60.17
             },
             {
               "date": "2026-11-26",
@@ -296880,7 +296926,11 @@
             },
             {
               "date": "2026-12-03",
-              "value": 61.95
+              "value": 61.97
+            },
+            {
+              "date": "2026-12-04",
+              "value": 64.32
             }
           ],
           "color": "#0a2540"
@@ -320330,11 +320380,15 @@
             },
             {
               "date": "2026-12-02",
-              "value": 22.97
+              "value": 23.0
             },
             {
               "date": "2026-12-03",
-              "value": 23.9
+              "value": 23.95
+            },
+            {
+              "date": "2026-12-04",
+              "value": 22.66
             }
           ],
           "color": "rgb(150, 175, 209)"
@@ -343783,11 +343837,15 @@
         },
         {
           "date": "2026-12-02",
-          "value": 22.97
+          "value": 23.0
         },
         {
           "date": "2026-12-03",
-          "value": 23.9
+          "value": 23.95
+        },
+        {
+          "date": "2026-12-04",
+          "value": 22.66
         }
       ]
     },

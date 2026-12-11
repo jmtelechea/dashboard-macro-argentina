@@ -1,29 +1,7 @@
 {
-  "updated_at": "2026-12-10T01:56:13+00:00",
+  "updated_at": "2026-12-11T03:24:22+00:00",
   "api": "https://apis.datos.gob.ar/series/api/series",
   "errors": [
-    "P1: se mantuvo la fuente anterior (No se pudo descargar P1 (145.3_INGNACUAL_DICI_M_38): The read operation timed out)",
-    "P2: se mantuvo la fuente anterior (No se pudo descargar P2 (148.3_INUCLEONAL_DICI_M_19): The read operation timed out)",
-    "P3: se mantuvo la fuente anterior (No se pudo descargar P3 (148.3_IREGULANAL_DICI_M_22): The read operation timed out)",
-    "P6: se mantuvo la fuente anterior (No se pudo descargar P6 (147.3_IBIENESNAL_DICI_T_19): The read operation timed out)",
-    "P7: se mantuvo la fuente anterior (No se pudo descargar P7 (147.3_ISERVICNAL_DICI_T_22): The read operation timed out)",
-    "P8: se mantuvo la fuente anterior (No se pudo descargar P8 (148.1_IPC_ESTACINAL_DICI_T_25): The read operation timed out)",
-    "S1: se mantuvo la fuente anterior (No se pudo descargar S1 (158.1_REPTE_0_0_5): The read operation timed out)",
-    "S5: se mantuvo la fuente anterior (No se pudo descargar S5 (58.1_MP_0_M_13): The read operation timed out)",
-    "E1: se mantuvo la fuente anterior (No se pudo descargar E1 (42.3_EPH_PUNTUATAL_0_M_30): The read operation timed out)",
-    "EXT_EXPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_EXPORT (74.3_IET_0_M_16): The read operation timed out)",
-    "EXT_IMPORT: se mantuvo la fuente anterior (No se pudo descargar EXT_IMPORT (74.3_IIT_0_M_25): The read operation timed out)",
-    "FISC_PRIMARY: se mantuvo la fuente anterior (No se pudo descargar FISC_PRIMARY (379.9_RESULTADO_017__31_73): The read operation timed out)",
-    "FISC_FINANCIAL: se mantuvo la fuente anterior (No se pudo descargar FISC_FINANCIAL (379.9_RESULTADO_017__18_38): The read operation timed out)",
-    "FISC_REVENUE_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar FISC_REVENUE_NOMINAL (172.3_TL_RECAION_M_0_0_17): The read operation timed out)",
-    "FISC_INCOME_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_1993_2006 (379.7_ING_CORR_1006__18_96): The read operation timed out)",
-    "FISC_INCOME_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2007_2014 (379.8_ING_CORR_2014__18_7): The read operation timed out)",
-    "FISC_INCOME_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_INCOME_2015 (379.9_ING_CORR_2017__13_2): The read operation timed out)",
-    "FISC_SPENDING_1993_2006: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_1993_2006 (379.7_GTOS_PRIMA006__44_3): The read operation timed out)",
-    "FISC_SPENDING_2007_2014: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2007_2014 (379.8_GTOS_PRIMA014__44_35): The read operation timed out)",
-    "FISC_SPENDING_2015: se mantuvo la fuente anterior (No se pudo descargar FISC_SPENDING_2015 (379.9_GTOS_PRIMA017__39_96): The read operation timed out)",
-    "ENERGY_SUBSIDIES_NOMINAL: se mantuvo la fuente anterior (No se pudo descargar ENERGY_SUBSIDIES_NOMINAL (452.2_ENERGIAGIA_0_T_7_56): The read operation timed out)",
-    "GDP: se mantuvo la fuente anterior (No se pudo descargar GDP (4.4_OGP_2004_T_17): The read operation timed out)",
     "IS_PRIVATE_REGISTERED_REAL: se mantuvo la copia anterior",
     "IS_SECTOR_REAL_COMPARISON: se mantuvo la copia anterior"
   ],
@@ -12494,6 +12472,10 @@
         {
           "date": "2026-12-03",
           "value": 484681.0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 513521.0
         }
       ]
     },
@@ -15337,6 +15319,10 @@
         {
           "date": "2026-12-03",
           "value": 4454309.0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4454241.0
         }
       ]
     },
@@ -38779,7 +38765,7 @@
         },
         {
           "date": "2026-11-25",
-          "value": 46691.0
+          "value": 46690.0
         },
         {
           "date": "2026-11-26",
@@ -38791,7 +38777,7 @@
         },
         {
           "date": "2026-11-30",
-          "value": 46659.0
+          "value": 46658.0
         },
         {
           "date": "2026-12-01",
@@ -38799,7 +38785,11 @@
         },
         {
           "date": "2026-12-02",
-          "value": 46670.0
+          "value": 46550.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 46591.0
         }
       ]
     },
@@ -69259,6 +69249,10 @@
         {
           "date": "2026-12-03",
           "value": 49167.0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 49259.0
         }
       ]
     },
@@ -96530,6 +96524,10 @@
         {
           "date": "2026-12-04",
           "value": 22.0625
+        },
+        {
+          "date": "2026-12-09",
+          "value": 22.375
         }
       ]
     },
@@ -114957,6 +114955,10 @@
         {
           "date": "2026-12-04",
           "value": 25.98
+        },
+        {
+          "date": "2026-12-09",
+          "value": 23.99
         }
       ]
     },
@@ -138420,6 +138422,10 @@
         {
           "date": "2026-12-02",
           "value": 48805.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 49167.0
         }
       ]
     },
@@ -161883,6 +161889,10 @@
         {
           "date": "2026-12-02",
           "value": 1617.5855
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1618.8328
         }
       ]
     },
@@ -185350,6 +185360,10 @@
         {
           "date": "2026-12-04",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1.28
         }
       ]
     },
@@ -186714,6 +186728,10 @@
         {
           "date": "2026-12-04",
           "value": -1649948.6914
+        },
+        {
+          "date": "2026-12-09",
+          "value": 441596.4324
         }
       ]
     },
@@ -196493,7 +196511,7 @@
         },
         {
           "date": "2026-07-31",
-          "value": 2313918.793210301
+          "value": 2314037.4990137485
         },
         {
           "date": "2026-08-03",
@@ -196573,7 +196591,7 @@
         },
         {
           "date": "2026-08-31",
-          "value": 2252634.0865353732
+          "value": 2252777.012671257
         },
         {
           "date": "2026-09-01",
@@ -196745,7 +196763,7 @@
         },
         {
           "date": "2026-10-30",
-          "value": 2187457.6185363405
+          "value": 2187449.3302243883
         }
       ],
       "deflator": {
@@ -255827,6 +255845,10 @@
             {
               "date": "2026-12-09",
               "value": 1624.4364
+            },
+            {
+              "date": "2026-12-10",
+              "value": 1628.0915
             }
           ],
           "color": "#0a2540"
@@ -280928,6 +280950,10 @@
         {
           "date": "2026-12-02",
           "value": 42.33148
+        },
+        {
+          "date": "2026-12-03",
+          "value": 54.53148
         }
       ],
       "calculation": {
@@ -296930,7 +296956,11 @@
             },
             {
               "date": "2026-12-04",
-              "value": 64.32
+              "value": 64.43
+            },
+            {
+              "date": "2026-12-09",
+              "value": 66.11
             }
           ],
           "color": "#0a2540"
@@ -320388,7 +320418,11 @@
             },
             {
               "date": "2026-12-04",
-              "value": 22.66
+              "value": 22.69
+            },
+            {
+              "date": "2026-12-09",
+              "value": 22.31
             }
           ],
           "color": "rgb(150, 175, 209)"
@@ -343845,7 +343879,11 @@
         },
         {
           "date": "2026-12-04",
-          "value": 22.66
+          "value": 22.69
+        },
+        {
+          "date": "2026-12-09",
+          "value": 22.31
         }
       ]
     },
